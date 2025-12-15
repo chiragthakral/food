@@ -1,0 +1,121 @@
+.contact-section {
+  position: relative;
+  background: linear-gradient(135deg, #ffe9ec, #fff8b5, #d8f8e1);
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.contact-container {
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  border-radius: 25px;
+  padding: 40px 60px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  z-index: 2;
+  animation: fadeIn 1.2s ease;
+}
+
+.contact-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #3e2723;
+  margin-bottom: 10px;
+}
+
+.contact-description {
+  font-size: 1.1rem;
+  color: #5d4037;
+  margin-bottom: 40px;
+}
+
+.cafe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.cafe-card {
+  background: #fffbea;
+  border-radius: 18px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cafe-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cafe-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.cafe-info {
+  padding: 15px 20px;
+  text-align: left;
+}
+
+.cafe-info h2 {
+  color: #4e342e;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.cafe-info p {
+  color: #6d4c41;
+  font-size: 0.95rem;
+  margin: 5px 0;
+  line-height: 1.4;
+}
+
+.floating-bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.4;
+  animation: float 10s infinite ease-in-out;
+}
+
+.bubble1 {
+  width: 130px;
+  height: 130px;
+  background: #ffc1cc;
+  top: 10%;
+  left: 10%;
+}
+
+.bubble2 {
+  width: 150px;
+  height: 150px;
+  background: #ffebb7;
+  bottom: 15%;
+  right: 8%;
+  animation-delay: 2s;
+}
+
+.bubble3 {
+  width: 100px;
+  height: 100px;
+  background: #baffc9;
+  top: 40%;
+  right: 25%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
